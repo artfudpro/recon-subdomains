@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+output/
+subs*.txt
+subs*.json
+found*.txt
